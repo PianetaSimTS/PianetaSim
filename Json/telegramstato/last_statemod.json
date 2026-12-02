@@ -562,7 +562,7 @@
   {
     "Author": "Basemental",
     "ModName": "Universal Venue List",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://basementalcc.com/mods/universal-venue-list/",
     "DataUltimaModifica": "22/10/2026",
     "Traduttore": null,
@@ -706,7 +706,7 @@
   {
     "Author": "Ellesimsworld",
     "ModName": "Attachment Styles",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/ellesimsworld/posts/download-styles-109014111",
     "DataUltimaModifica": "12/05/2026",
     "Traduttore": "di LadySilka",
@@ -722,7 +722,7 @@
   {
     "Author": "Ellesimsworld",
     "ModName": "Origins",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/preview-origins-155576051",
     "DataUltimaModifica": "29/09/2026",
     "Traduttore": "di Leo",
@@ -738,7 +738,7 @@
   {
     "Author": "Ellesimsworld",
     "ModName": "Plumjob",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/download-plumjob-122583054",
     "DataUltimaModifica": "30/05/2025",
     "Traduttore": "di LadyPsycoTrilly",
@@ -754,7 +754,7 @@
   {
     "Author": "Ellesimsworld",
     "ModName": "Romantica: A Lover's Type Mod",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/download-lovers-137991992",
     "DataUltimaModifica": "03/09/2025",
     "Traduttore": "di Sha",
@@ -770,7 +770,7 @@
   {
     "Author": "Ellesimsworld",
     "ModName": "Timelines",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/ellesimsworld/posts/preview-2-0-163737246",
     "DataUltimaModifica": "15/07/2026",
     "Traduttore": "di AngiePixelWords",
@@ -2226,7 +2226,7 @@
   {
     "Author": "Scumbumbo/Basemental",
     "ModName": "Packing Crates",
-    "Status": "sconosciuta",
+    "Status": "problemi minori",
     "SiteLink": "https://scumbumbomods.com/packing-crates/",
     "DataUltimaModifica": "27/08/2025",
     "Traduttore": null,
@@ -2834,9 +2834,9 @@
   {
     "Author": "Tyjokr/Thepancake1",
     "ModName": "Color Sliders ",
-    "Status": "sconosciuta",
+    "Status": "aggiornata",
     "SiteLink": "https://www.patreon.com/tyjokr/posts/update-color-by-173692221",
-    "DataUltimaModifica": "17/11/2026",
+    "DataUltimaModifica": "02/12/2026",
     "Traduttore": null,
     "LinkTraduzione": null,
     "Translation": "non necessaria",
