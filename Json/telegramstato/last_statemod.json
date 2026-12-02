@@ -1314,7 +1314,7 @@
   {
     "Author": "Lot 51",
     "ModName": "Core Library",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/core",
     "DataUltimaModifica": "19/10/2026",
     "Traduttore": null,
@@ -1330,7 +1330,7 @@
   {
     "Author": "Lot 51",
     "ModName": "Custom Channel Injector",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/mods/custom-channel-injector",
     "DataUltimaModifica": "02/05/2026",
     "Traduttore": null,
@@ -1346,7 +1346,7 @@
   {
     "Author": "Lot 51",
     "ModName": "Ding & Ditch Smart Doorbell",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/mods/smart-doorbell",
     "DataUltimaModifica": "09/09/2026",
     "Traduttore": "di Sha",
@@ -1362,7 +1362,7 @@
   {
     "Author": "Lot 51",
     "ModName": "Free-Range",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/mods/free-range",
     "DataUltimaModifica": "22/03/2026",
     "Traduttore": "di Sha",
@@ -1378,7 +1378,7 @@
   {
     "Author": "Lot 51",
     "ModName": "Suite Life",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/mods/suite-life",
     "DataUltimaModifica": "12/02/2026",
     "Traduttore": "di Sha",
@@ -1392,9 +1392,9 @@
     "NoteIT": null
   },
   {
-    "Author": "Lot51",
+    "Author": "Lot 51",
     "ModName": "Plum Telephone Company",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://lot51.cc/mods/telephone",
     "DataUltimaModifica": "22/03/2026",
     "Traduttore": "di Sha",
@@ -1426,7 +1426,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Additional In-Date Choices",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/109198259",
     "DataUltimaModifica": "09/04/2026",
     "Traduttore": "di Julesss9411",
@@ -1442,7 +1442,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "CPS Overhaul & Foster Home",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/lumpinou/posts/mod-cps-overhaul-165513703",
     "DataUltimaModifica": "12/08/2026",
     "Traduttore": "di Leo",
@@ -1458,7 +1458,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Curious Inquiries",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/112382548",
     "DataUltimaModifica": "23/06/2024",
     "Traduttore": "di Sha",
@@ -1474,7 +1474,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "End Friendship",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-end-mod-for-112382548",
     "DataUltimaModifica": "19/02/2025",
     "Traduttore": "di Sha",
@@ -1490,7 +1490,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Immortalize Moments",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/135400579",
     "DataUltimaModifica": "05/02/2026",
     "Traduttore": "di Sha",
@@ -1506,7 +1506,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Law & Disorder",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-law-disorder-140597715",
     "DataUltimaModifica": "14/02/2026",
     "Traduttore": "di Sha",
@@ -1522,12 +1522,12 @@
   {
     "Author": "Lumpinou",
     "ModName": "LGBTQIA+: Gender & Orientation Overhaul",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/lgbtqia-mod-v1-1-68337709",
     "DataUltimaModifica": "09/11/2026",
     "Traduttore": "di Leo",
     "LinkTraduzione": "https://www.patreon.com/posts/lgbtqia-italiana-121489195?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share",
-    "Translation": "aggiornata",
+    "Translation": "compatibile",
     "DataTraduzione": "11/11/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
@@ -1538,7 +1538,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Lovestruck: Choose Turn Ons & Turns Offs in Live Mode",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-lovestruck-108890115",
     "DataUltimaModifica": "01/02/2025",
     "Traduttore": null,
@@ -1554,7 +1554,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Lovestruck: Teens' Cupid's Corner",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-lovestruck-4-108998699",
     "DataUltimaModifica": "05/08/2024",
     "Traduttore": null,
@@ -1570,7 +1570,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Milestone Cheats",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/80693931",
     "DataUltimaModifica": "12/03/2024",
     "Traduttore": "di LoryNa",
@@ -1586,7 +1586,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Milestones Expanded",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-milestones-4-80639650",
     "DataUltimaModifica": "09/02/2026",
     "Traduttore": "di LoryNa",
@@ -1602,7 +1602,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Mood Pack",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/43759541",
     "DataUltimaModifica": "06/05/2026",
     "Traduttore": "di LoryNa",
@@ -1618,7 +1618,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Open Love Life",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/42086339",
     "DataUltimaModifica": "31/03/2026",
     "Traduttore": "di Leo",
@@ -1634,7 +1634,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Rambunctious Religions",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/rambunctious-now-39824076",
     "DataUltimaModifica": "13/10/2025",
     "Traduttore": "di Leo",
@@ -1650,7 +1650,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Road to Romance",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/road-to-romance-39785932",
     "DataUltimaModifica": "02/02/2025",
     "Traduttore": "di Leo",
@@ -1666,7 +1666,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Romance Style Behavior Tweaks - Marks in Menus and Autonomy",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-romance-in-4-117575893",
     "DataUltimaModifica": "09/12/2024",
     "Traduttore": null,
@@ -1682,7 +1682,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "RPO Relationship & Pregnancy Overhaul - tutti i moduli",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/75983577",
     "DataUltimaModifica": "29/11/2026",
     "Traduttore": "di LoryNa",
@@ -1698,7 +1698,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Say Something To",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/110042191",
     "DataUltimaModifica": "02/11/2025",
     "Traduttore": "di Sha",
@@ -1714,7 +1714,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Science Baby Tweak",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/mod-science-baby-80018691",
     "DataUltimaModifica": "31/10/2023",
     "Traduttore": "di LoryNa",
@@ -1730,7 +1730,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Talents & Weaknesses",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/51561971",
     "DataUltimaModifica": "04/04/2026",
     "Traduttore": "di Sha",
@@ -1746,7 +1746,7 @@
   {
     "Author": "Lumpinou",
     "ModName": "Toolbox",
-    "Status": "sconosciuta",
+    "Status": "compatibile",
     "SiteLink": "https://www.patreon.com/posts/86658397?utm_campaign=postshare_fan",
     "DataUltimaModifica": "10/11/2026",
     "Traduttore": null,
