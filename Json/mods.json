@@ -11,7 +11,7 @@
     "DataTraduzione": "04/03/2025",
     "Categoria": "Carriere",
     "MODIT": " Nessuna",
-    "DLCIT": "NECESSARI:  • Gioco Base  •  Vita sull'Isola  RACCOMANDATI:  • Vita da Genitori",
+    "DLCIT": "OBBLIGATORI: • Gioco Base • Vita sull'Isola RACCOMANDATI: • Vita da Genitori",
     "DescrizioneIT": "Aggiunge lavori fissi e part-time di babysitter. Il lavoro fisso è disponibile per gli adolescenti e il lavoro part-time per gli studenti universitari adolescenti o giovani adulti. I lavori sono disponibili principalmente di notte, anche se alcuni durante il giorno.\n",
     "NoteIT": ""
   },
@@ -27,7 +27,7 @@
     "DataTraduzione": "17/08/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod modifica le opzioni di asilo nido per i sim Neonati, Lattanti e Bebè. Potranno essere mandati in qualsiasi momento. I Sim all'asilo nido possono acquisire abilità e i bisogni verranno soddisfatti in modo più efficace.",
     "NoteIT": "Con il pacchetto BetterDaycare_OPTIONAL_Add_DaycareFees installato, le spese per l'asilo nido non vengono detratte dal budget familiare."
   },
@@ -43,7 +43,7 @@
     "DataTraduzione": "21/04/2026",
     "Categoria": "Aspirazioni",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge una nuova aspirazione dedicata al blogging. I Sims possono creare e gestire un blog personale, aumentare le proprie abilità di scrittura e blogging, interagire con i follower e persino guadagnare denaro grazie ai contenuti pubblicati.",
     "NoteIT": ""
   },
@@ -59,7 +59,7 @@
     "DataTraduzione": "12/04/2026",
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "Questa mod rende la vita sociale dei Sims molto più dinamica, facendo sì che amici, parenti e NPC invitino spontaneamente il tuo Sim a eventi, uscite e attività sociali.",
     "NoteIT": ""
   },
@@ -75,7 +75,7 @@
     "DataTraduzione": "12/09/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge nuove funzionalità al matrimonio come: la pianificazione, assumere un wedding planner, nuovi social e altro ancora. Modifica inoltre il modo in cui si svolgono i matrimoni del gioco base e i matrimoni con il mio matrimonio, nonché le proposte e altro ancora.",
     "NoteIT": "ATTENZIONE leggere attentamente la Descrizione dei CONFLITTI con altre mod."
   },
@@ -91,7 +91,7 @@
     "DataTraduzione": "24/04/2023",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge 8 nuove attività negli appuntamenti per far divertire insieme i tuoi Sim. Disponibile per i Sims adolescenti e più grandi.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -123,7 +123,7 @@
     "DataTraduzione": "31/08/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge le Cure Dentistiche! Ora il tuo Sim può avere le carie, l'alito cattivo, aver bisogno dell'apparecchio, i bambini possono farsi togliere i denti e gli adolescenti possono farsi estrarre i denti del giudizio. Tutti possono godersi una visita dal dentista!",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -139,7 +139,7 @@
     "DataTraduzione": "11/11/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Si tratta di una mod che si concentra sulla neurodiversità, l'autostima, la salute mentale, la dipendenza, la valutazione e i trattamenti.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -155,7 +155,7 @@
     "DataTraduzione": "14/11/2024",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Shared Tuning di Adeepindigo - Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base RACCOMANDATI: Vita da genitori - Oasi innevata - Nuove stelle - Vita da liceali",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Vita da genitori - Oasi innevata - Nuove stelle - Vita da liceali",
     "DescrizioneIT": "Aggiunge attività e molto altro per gli adolescenti.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -171,7 +171,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Shared Tuning di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Amplia il sistema educativo del gioco, aggiunge nuove opzioni per l'apprendimento, migliorando la carriera scolastica dei Sims e introducendo nuove interazioni, eventi scolastici e opportunità per rendere l’esperienza educativa più realistica e coinvolgente.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -187,7 +187,7 @@
     "DataTraduzione": "02/06/2024",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge pensieri casuali ai Sims, influenzando le loro emozioni e azioni, arricchendo così la loro vita mentale e rendendoli più realistici.",
     "NoteIT": null
   },
@@ -203,7 +203,7 @@
     "DataTraduzione": "17/08/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge la cura base degli occhi al tuo gioco. Ora ai Sims possono essere diagnosticati problemi agli occhi. Esami oculistici regolari, lenti a contatto e occhiali da vista possono aiutare a identificare e quindi a mitigare questi problemi. La chirurgia laser dell'occhio è un'opzione solo per alcune condizioni. ",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -219,7 +219,7 @@
     "DataTraduzione": "01/04/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Universal Venue List di Basemental o Venue Changes di Zerbu",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Migliora l'esperienza di gioco per i Sim anziani, aggiungendo nuove interazioni, attività e opzioni per una vita più ricca e soddisfacente. Con questo mod, gli anziani possono godere di hobby, relazioni e momenti speciali, portando una maggiore profondità e realismo alla loro fase della vita.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -235,7 +235,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base - Al lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al lavoro",
     "DescrizioneIT": "Mod completa per l'assistenza sanitaria che aggiunge nuove malattie, lesioni, condizioni croniche, allergie, emergenze mediche e condizioni di salute legate alla gravidanza, nonché cure preventive, sistema immunitario naturale, farmaci e integratori, visite mediche, vaccinazioni, malattie mortali e altro ancora.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -251,7 +251,7 @@
     "DataTraduzione": "15/04/2026",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base - Cani e Gatti",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Cani e Gatti",
     "DescrizioneIT": "Questa mod aggiunge 3 carriere per cani e gatti, ispirato a The Sims 2 Pets. Gli animali domestici ora possono entrare nel settore sicurezza, spettacolo o servizi.",
     "NoteIT": ""
   },
@@ -267,7 +267,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Mod che serve per il funzionamento di altre mod.",
     "NoteIT": "INSTALLARNE UNA per tutte le sue mod"
   },
@@ -283,7 +283,7 @@
     "DataTraduzione": "12/11/2026",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Si tratta di una mod di utilità che consente alle mod di Adeepindigo di condividere dati, risorse e informazioni. Puoi generare un report con dettagli utili per installazione e troubleshooting, come le mod installate, le dipendenze, i conflitti, la correttezza della versione e altri dati simili.",
     "NoteIT": "INSTALLARNE UNA SOLA per tutte le mod che la richiedono"
   },
@@ -299,7 +299,7 @@
     "DataTraduzione": "01/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo CONSIGLIATE: Language Barriers di Frankk",
-    "DLCIT": "NECESSARI: Gioco Base  RACCOMANDATI: Vita in città - Avventure nella giungla - Oasi innevata - Vita sull'isola - Vita in città -  Gita All’Aria Aperta  ",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Vita in città - Avventure nella giungla - Oasi innevata - Vita sull'isola - Vita in città - Gita All’Aria Aperta",
     "DescrizioneIT": "Viaggia in The Sims 4, puoi avere auto e molto altro! ",
     "NoteIT": "Sebbene la mod base non richieda espansioni per funzionare, né una carriera né un’aspirazione specifica, il gioco potrebbe risultare fortemente limitato senza gli altri pacchetti. CONSIGLIO di leggere la descrizione della mod fornita nel Patreon della traduzione di Leo. \n\nATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -315,7 +315,7 @@
     "DataTraduzione": "29/04/2026",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: • Gioco Base • Nuove Stelle • Vita in Città",
+    "DLCIT": "OBBLIGATORI: • Gioco Base • Nuove Stelle • Vita in Città",
     "DescrizioneIT": "Questa mod aggiunge una carriera semi-attiva dedicata agli influencer e creator online. I Sims possono diventare veri e propri “Simstuber”, creando video, facendo livestream, interagendo con i follower e costruendo la propria fama sui social.",
     "NoteIT": ""
   },
@@ -331,7 +331,7 @@
     "DataTraduzione": "29/10/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Stagioni",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Stagioni",
     "DescrizioneIT": "Campi estivi da esplorare per bambini e adolescenti.",
     "NoteIT": ""
   },
@@ -347,7 +347,7 @@
     "DataTraduzione": "26/03/2023",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge la possibilità ai vostri sim di farsi un tatuaggio tramite rabbithole. Avranno la possibilità di scegliere un tatuaggio o ricevere un tatuaggio casuale. Ottenere tatuaggi temporanei a parti del corpo specifiche. Disponibile per i Sims da adolescenti a superiori.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -363,7 +363,7 @@
     "DataTraduzione": "04/03/2025",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base RACCOMANDATI: Nuove stelle - Vita in città",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Nuove stelle - Vita in città",
     "DescrizioneIT": "Questa mod rivisita la carriera dello scrittore, aggiungendo nuove interazioni, obiettivi e opzioni di carriera, rendendo l'esperienza più ricca e dinamica.\n",
     "NoteIT": ""
   },
@@ -379,7 +379,7 @@
     "DataTraduzione": "12/04/2026",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa MOD aiuta i tuoi Sims a completare le attività quotidiane, consentendo loro al contempo di acquisire le competenze e/o i requisiti necessari per promozioni e prestazioni. ",
     "NoteIT": ""
   },
@@ -395,7 +395,7 @@
     "DataTraduzione": "02/04/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Shared Utilities di Adeepindigo - Mood Pack di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base RACCOMANDATI: Vita da Genitori - Oasi Innevata",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Vita da Genitori - Oasi Innevata",
     "DescrizioneIT": "Aggiunge la Pre-Adolescenza, i sim passano dall'essere bambini ad essere pre-adolescenti prima di diventare adolescenti. Saranno più bassi rispetto gli adolescenti e avranno il tratto preadolescente.",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -411,7 +411,7 @@
     "DataTraduzione": "27/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIEShared Utilities di Adeepindigo ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod è stata creata per incoraggiare e introdurre nuovi modi di vivere uno stile di vita più sano per i tuoi Sims.\n",
     "NoteIT": "ATTENZIONE: sostituire la General Pie Menus con la Shared Utilities.  \nVa installata SOLO UNA mod Shared Utilities."
   },
@@ -427,7 +427,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Permette al giocatore di far sedere i sim in modo composto.",
     "NoteIT": ""
   },
@@ -443,7 +443,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: Core Library di Lotto 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Better Ladders è una mod che migliora l’uso delle scale: i Sims si muovono più velocemente e possono salire/scendere anche mentre portano oggetti o bambini. Include una variante opzionale in cui i Sims scendono sempre scivolando.",
     "NoteIT": ""
   },
@@ -459,7 +459,7 @@
     "DataTraduzione": null,
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge un sacco di nomi al gioco, ma davvero un sacco! Soprattutto sono nomi che derivano da culture diverse il che rende il gioco molto più realistico. Vi consiglio di leggere attentamente il post della modder, dove troverete anche l'elenco dei nomi inseriti.",
     "NoteIT": "Questa mod entrerà in conflitto con qualsiasi altra lista di nomi, quelle che aggiungono o modificano i nomi dei sim."
   },
@@ -491,7 +491,7 @@
     "DataTraduzione": "29/07/2026",
     "Categoria": "Utilità",
     "MODIT": "Serve per il funzionamento di altre mod",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod di Annasiims",
     "NoteIT": ""
   },
@@ -507,7 +507,7 @@
     "DataTraduzione": "01/07/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam - Mood Pack di Lumpinou - GenPie Menù di A𝗇𝗇𝖺𝗌𝗂𝗂𝗆𝗌  RACCOMANDATE: The Custom Preferences Mod di Zerbu",
-    "DLCIT": "NECESSARI: Gioco base",
+    "DLCIT": "OBBLIGATORI: Gioco base",
     "DescrizioneIT": "Zodiac Signs è una mod di AnnaSims che aggiunge al mondo di The Sims 4 il sistema dei segni zodiacali, arricchendo la personalità e la narrazione dei tuoi Sim. I Sim potranno avere un proprio segno zodiacale, scoprire segno lunare e ascendente, consultare oroscopi giornalieri e romantici, verificare la compatibilità con altri Sim e ottenere nuovi tratti ispirati allo zodiaco.",
     "NoteIT": ""
   },
@@ -523,7 +523,7 @@
     "DataTraduzione": "14/10/2025",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "RACCOMANDATE: Plumfruit Essentials di Arnie - Luminova di Arnie",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "FutureFruit è un pacchetto futuristico con 14 nuovi oggetti: computer curvi e flessibili , un tablet innovativo, la scrivania SmartDesk con display avvolgente, uno specchio smart e 6 widget da muro.",
     "NoteIT": "⚠️ IL MODDER SEMBRA ESSERE ATTUALMENTE IN PAUSA. CONTROLLA LO STATO DELLE SUE MOD PRIMA DI SCARICARLE"
   },
@@ -539,7 +539,7 @@
     "DataTraduzione": "14/10/2025",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base RACCOMANDATI: Stagioni - Pulizie di Primavera ",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Stagioni - Pulizie di Primavera",
     "DescrizioneIT": "Luminova è un nuovo marchio immaginario che presenta 17 nuovi oggetti intelligenti! Questo marchio potrebbe espandersi in futuro con ulteriori dispositivi intelligenti. ",
     "NoteIT": "⚠️ IL MODDER SEMBRA ESSERE ATTUALMENTE IN PAUSA. CONTROLLA LO STATO DELLE SUE MOD PRIMA DI SCARICARLE"
   },
@@ -555,7 +555,7 @@
     "DataTraduzione": "24/12/2025",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nesssuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Plumfruit Essentials è una mod che introduce una linea di prodotti ispirata ad Apple, elegante e minimalista. Include smartphone, computer, tablet e accessori high-tech con design moderni. Offre nuove funzionalità realistiche e opzioni decorative, arricchendo il gameplay con uno stile tecnologico raffinato. Perfetto per simulazioni contemporanee.",
     "NoteIT": "⚠️ IL MODDER SEMBRA ESSERE ATTUALMENTE IN PAUSA. CONTROLLA LO STATO DELLE SUE MOD PRIMA DI SCARICARLE"
   },
@@ -571,7 +571,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod sblocca tutti i tipi di lotto.",
     "NoteIT": "Va usata una sola Venue List"
   },
@@ -587,7 +587,7 @@
     "DataTraduzione": "25/03/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Mangiamo Fuori",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Mangiamo Fuori",
     "DescrizioneIT": "Questa mod migliora l'esperienza del ristorante, aggiungendo nuove funzionalità, interazioni e opzioni per rendere più coinvolgenti le esperienze culinarie nel gioco.",
     "NoteIT": null
   },
@@ -603,7 +603,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiungerà più nomi al pulsante random (per umani, animali domestici, robot...) e ai townies del tuo gioco da tutto il mondo, come nomi francesi, italiani, inglesi, latini e altri con compatibilità con tutte le lingue di gioco.",
     "NoteIT": null
   },
@@ -619,7 +619,7 @@
     "DataTraduzione": "22/10/2026",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Framework di Danitysimmer - Mood Pack di Lumpinou - Core Library di Lot 51 - Universal Venue List di Basemental RACCOMANDATE: Custom Channel Injector di Lot51 (se usi il nuovo canale Fashion)",
-    "DLCIT": "NECESSARI: Gioco Base - Al Lavoro - Nuove Stelle - Vita Universitaria - Usciamo Insieme",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al Lavoro - Nuove Stelle - Vita Universitaria - Usciamo Insieme",
     "DescrizioneIT": "Questa mod aggiunge una carriera e interazioni creative legate alla moda, permettendo ai Sim di lavorare come stilisti professionisti e molto altro.",
     "NoteIT": "ATTENZIONE! Aggiunta una mod necessaria: Framework di Danitysimmer e una raccomadata:  Custom Channel Injector di Lot51, se si usa il nuovo canale Fashion della mod."
   },
@@ -635,7 +635,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": "Serve per il funzionamento di altre mod."
   },
@@ -651,7 +651,7 @@
     "DataTraduzione": "29/07/2026",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": "Serve per il funzionamento di altre mod. "
   },
@@ -667,7 +667,7 @@
     "DataTraduzione": "",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Core Library di Lot 51 - Mood Pack di Lumpinou - General Sports Pie Menu di Danitysimmer - Framework di Danitysimmer",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod introduce una carriera basata sul basket maschile. I giocatori possono creare e gestire atlete professioniste, affrontando nuove sfide e interazioni legate al mondo dello sport, ampliando le opzioni di carriera nel gioco.",
     "NoteIT": "Il 26 Aprile è stata rilasciata la versione Patreon al pubblico."
   },
@@ -715,7 +715,7 @@
     "DataTraduzione": "01/05/2026",
     "Categoria": "Tratti",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge quattro tratti che rappresentano i quattro principali stili di attaccamento: Sicuro, Ansioso, Evitante e Disorganizzato.",
     "NoteIT": ""
   },
@@ -747,7 +747,7 @@
     "DataTraduzione": "25/05/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam ",
-    "DLCIT": "NECESSARI: Gioco base - Vita Universitaria - Al Lavoro - Vita da Liceali",
+    "DLCIT": "OBBLIGATORI: Gioco base - Vita Universitaria - Al Lavoro - Vita da Liceali",
     "DescrizioneIT": "Sono finiti i giorni in cui i tuoi Sims potevano semplicemente andare al pannello della carriera e selezionare un lavoro. Con questa mod, il tuo sim dovrà superare un colloquio e avere la laurea richiesta.",
     "NoteIT": null
   },
@@ -779,7 +779,7 @@
     "DataTraduzione": "06/09/2026",
     "Categoria": "Varie",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa MOD permette di aggiungere un'età reale ai vostri Sim in base alla loro fase di vita: 16, 18, 25 e 50 anni.",
     "NoteIT": ""
   },
@@ -843,7 +843,7 @@
     "DataTraduzione": "13/10/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Con la Trick or Treating, mod realizzata da GrumpyMods, potrete rendere la notte più spaventosa dell'anno ancora più speciale, portando nel vostro gioco la tradizionale raccolta di caramelle porta a porta!",
     "NoteIT": ""
   },
@@ -859,7 +859,7 @@
     "DataTraduzione": "19/07/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Simula le dinamiche sociali dell'epoca dell'alta società e introduce nuove opzioni di gioco storiche. E' ispirata dalla popolare serie Netflix Bridgerton, i tuoi Sim possono imparare la nuova abilità di galateo, organizzare balli, acquistare o ereditare grandi tenute, affrontare o evitare scandali e persino finire nei giornali di gossip di Lady Whistledown.",
     "NoteIT": null
   },
@@ -875,7 +875,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Vita in Campagna",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita in Campagna",
     "DescrizioneIT": "Permette ai Sim di cavalcare draghi nel gioco. Aggiunge creature fantastiche che possono essere addestrate, montate e utilizzate per spostamenti veloci o semplicemente per vivere avventure epiche, arricchendo l’esperienza di gioco con un tocco di magia e fantasia.",
     "NoteIT": null
   },
@@ -891,7 +891,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: The Custom Preferences Mod di Zerbu",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce nuove creature occulte segrete nel gioco, non disponibili tramite il gameplay standard. I Sim possono scoprire e interagire con queste misteriose entità, aggiungendo un livello di mistero e magia nascosta nel mondo di gioco.",
     "NoteIT": null
   },
@@ -907,7 +907,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Arricchisce le relazioni romantiche in The Sims 4, introducendo la possibilità per i Sim di trovare la loro \"anima gemella\". I Sim che si considerano anime gemelle vivranno una connessione profonda e unica, con interazioni speciali e una relazione che va oltre le normali dinamiche di coppia.",
     "NoteIT": null
   },
@@ -923,7 +923,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Ora i tuoi Sims possono avere fino a cinque tratti diversi con assoluta facilità, dando ai tuoi Sims la possibilità di avere più profondità e personalità di prima.",
     "NoteIT": "thepancake1 è in pausa dal modding. Questa mod è stata adottata e sarà mantenuta da Kallixer."
   },
@@ -939,7 +939,7 @@
     "DataTraduzione": "16/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge una varietà di nuove funzionalità in The Sims 4, migliorando l’esperienza quotidiana con nuove emozioni, interazioni sociali, eventi casuali e aspetti della vita come salute, bellezza, ciclo mestruale e cambiamenti fisici. I Sim vivranno situazioni più realistiche, come malesseri, trasformazioni fisiche, crisi adolescenziali, e altro, arricchendo le dinamiche del gioco.",
     "NoteIT": ""
   },
@@ -955,7 +955,7 @@
     "DataTraduzione": "21/09/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51  CONSIGLIATE: Longer Infant OR Toddler Crying Add-on di Kemzima - Malattie & Infortuni pediatrici di LoryNaMods - Healthcare Redux di Adeepindigo - Responsible Pregnancy di Kemzima ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "MOD:\nFunctional Baby Monitor Mod di Kemzima aggiunge a The Sims 4 dei baby monitor realmente funzionali, con modelli audio e video dedicati a neonati, lattanti e bebè. I monitor possono segnalare pianti e bisogni, permettere ai Sims di controllare i piccoli a distanza e, nei modelli più avanzati, riprodurre ninne nanne, parlare o tranquillizzare il bambino e visualizzare letture simulate su sonno e parametri vitali.\n\nCC:\nIl CC Pack decorativo include una serie di oggetti coordinati a tema baby monitor, pensati per arredare camerette e spazi dedicati ai più piccoli. Gli elementi sono puramente estetici e permettono di aggiungere dettagli moderni e realistici agli ambienti di The Sims 4.",
     "NoteIT": "ATTENZIONE: Va installata una solo versione!\no la mod completa o solo i CC pack."
   },
@@ -971,7 +971,7 @@
     "DataTraduzione": "",
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod modifica il pianto di neonati e lattanti.",
     "NoteIT": "Compatibilità: Questa mod sovrascrive la sintonia del pianto di neonati e bambini piccoli di EA e può entrare in conflitto con altre mod che modificano le stesse interazioni"
   },
@@ -987,7 +987,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51  CONSIGLIATE: Basemental Drugs di Basemental - Child Birth Mod di Pandasama - Healthcare Redux di Adeepindigo - RPO Relationship & Pregnancy Overhaul - tutti i moduli di Lumpinou -  Divergent Sims di Adeepindigo ",
-    "DLCIT": "NECESSARI: Gioco BAse - Stagioni (solo per il modulo 5) CONSIGLIATI: Vita in città - Cani e Gatti - Vita da Campagna - Giorno alla Spa - Giorno del Bucato",
+    "DLCIT": "OBBLIGATORI: Gioco BAse - Stagioni (solo per il modulo 5) CONSIGLIATI: Vita in città - Cani e Gatti - Vita da Campagna - Giorno alla Spa - Giorno del Bucato",
     "DescrizioneIT": "La mod Responsible Pregnancy aggiunge meccaniche realistiche di salute per la gravidanza a The Sims 4. Questa mod si concentra principalmente su ciò che i Sims DOVREBBERO e NON DOVREBBERO fare durante la gravidanza e dopo il parto. Le azioni durante la gravidanza hanno conseguenze dirette sia per la salute del Sim sia per la condizione del bambino alla nascita.\n\nATTENZIONE: Mod a Sistema Modulare\nQuesta mod è suddivisa in moduli separati. Puoi installare solo quelli che vuoi, oppure installarli tutti per vivere l'esperienza completa. Ogni modulo si concentra su un aspetto specifico del rischio per la salute o della gravidanza.",
     "NoteIT": "Il modulo 7 richiede l'installazione di almeno UNO dei moduli 1 o 6 insieme al pacchetto CORE."
   },
@@ -1003,7 +1003,7 @@
     "DataTraduzione": "02/10/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Finalmente anche i tuoi bambini e adolescenti possono andare a scuola in autobus!\nLa School Bus Service Mod di Kemzima aggiunge un vero servizio di scuolabus al gioco, con arrivi mattutini, visite pomeridiane e nuove interazioni per studenti e genitori o tutori.",
     "NoteIT": "è compatibile con: - Go to School di Zerbu - Education Overhaul di Adeepindigo - Shorter School Hours di MSQSIMS - High School Anywhere di Lunar Britney"
   },
@@ -1019,7 +1019,7 @@
     "DataTraduzione": null,
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa impone un’uniforme scolastica identica per tutti gli studenti (anche quelli di squadra o club), sceglie una sola opzione colore tra le cinque disponibili (nero, grigio, rosa, plaid verde, bordeaux).",
     "NoteIT": null
   },
@@ -1035,7 +1035,7 @@
     "DataTraduzione": "04/12/2026",
     "Categoria": "Varie",
     "MODIT": "NECESSARIE: Homestead Helper di Littlbowbub",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La Grannies Cookbook è una mod che aggiunge un ricettario personalizzato al tuo gioco, permettendo ai tuoi Sim di cucinare una vasta gamma di ricette esclusive non presenti nel gioco base!",
     "NoteIT": "Le ricette sono scaricabili a parte, le trovate sempre qui sul sito con il nome: Ricette Grannies Cookbook di Littlbowbub"
   },
@@ -1051,7 +1051,7 @@
     "DataTraduzione": "04/12/2026",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "L'Homestead Helper è una mod di supporto che contiene elementi grafici per le mod di cucina di littlbowbub. ",
     "NoteIT": "Serve per il funzionamento di altre mod."
   },
@@ -1083,7 +1083,7 @@
     "DataTraduzione": "13/06/2026",
     "Categoria": "Varie",
     "MODIT": "NECESSARIE: Homestead Helper di Littlbowbub •  Grannies Cookbook di Littlbowbub",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Ricette per la mod Grannies Cookbook.",
     "NoteIT": "Le traduzioni delle ricette sono state fatte in collaborazione tra Leo & AngiePixelWords. Cliccando sul nome verrete portati al Patreon di Leo e da lì troverete linkate anche le ricette di Angie da poter scaricare. Le ricette sono compatibili con il gioco base salvo diversa indicazione. Controlla il nome della ricetta per eventuali requisiti di pack aggiuntivi. Per maggiori informazioni sulle singole ricette, visita la pagina di download della ricetta originale."
   },
@@ -1115,7 +1115,7 @@
     "DataTraduzione": "24/08/2026",
     "Categoria": "Gameplay",
     "MODIT": " NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Black Death Edition di llazyneiph porta la Peste Nera in The Sims 4! I Sims possono infettarsi e contagiare progressivamente gli altri, sviluppando diversi sintomi fino a rischiare la morte. Potrai scegliere dove far partire l’epidemia e persino chiamare il Medico della Peste, che tenterà di curare i malati con improbabili rimedi medievali… non sempre efficaci!",
     "NoteIT": ""
   },
@@ -1131,7 +1131,7 @@
     "DataTraduzione": "14/05/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51 - Pack Tests di Frankk - Ballroom Dance Mod di Mod Revivor/Mercuryfoam RACCOMANDATE: Medieval Cookbook di Littlbowbub",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce il concetto di nobiltà e monarchia nel gioco. I Sims possono diventare membri della famiglia reale, governare terre, avere titoli nobiliari e partecipare a eventi di corte. Questa mod aggiunge nuove carriere, interazioni e possibilità di gioco legate alla vita di corte, creando un'esperienza più regale e aristocratica per i giocatori.",
     "NoteIT": ""
   },
@@ -1147,7 +1147,7 @@
     "DataTraduzione": null,
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base - Al Lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al Lavoro",
     "DescrizioneIT": "Hai mai desiderato far diventare il tuo Sim un Modder? Da oggi puoi con questa nuova carriera attiva!",
     "NoteIT": null
   },
@@ -1163,7 +1163,7 @@
     "DataTraduzione": null,
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base - Vita da Genitori",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita da Genitori",
     "DescrizioneIT": "Essere un Genitore è un duro lavoro e merita assolutamente un aiuto finanziario, specialmente quando sei un genitore single o il tuo partner è fuori tutto il giorno per un lavoro sottopagato e/o non puoi permetterti una babysitter. Inizia oggi, l'Associazione Casa Dolce Casa sarà felice di aiutarti!",
     "NoteIT": null
   },
@@ -1179,7 +1179,7 @@
     "DataTraduzione": null,
     "Categoria": "Oggetti Funzionali",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base - Accessorio da Brivido",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Accessorio da Brivido",
     "DescrizioneIT": "Piccola mod per festeggiare Halloween! Dal menu \"Ricette Speciali Halloween\" troverete 3 nuove ricette e da oggi i vostri Sims potranno diventare temporaneamente fantasmi con il nuovo drink \"Drink Fantasmagorico\"! Infatti se lo berranno, potranno godersi l'esperienza per circa 3 ore! Non è fantasmagorico?!",
     "NoteIT": null
   },
@@ -1195,7 +1195,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lotto 51 - XML Injector di Scumbumbo/Triplis/LittleMsSam - Mood Pack Mod di Lumpinou - Negozio di Maternità - EPI Mod di LoryNa",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "In questa mod sono presenti un'app di monitoraggio di gravidanza, un nuovo NPC, nuove interazioni al computer e la possibilità di scegliere la preferenza di nutrizione per il neonato.\n ",
     "NoteIT": "ATTENZIONE: È stata aggiunta la mod Core Library. necessaria per il corretto funzionamento della mod. \nNOTA IMPORTANTE DELLA MODDER: Un'installazione eccessiva di oggetti CC per neonati, neonati e bambini piccoli o CC rotti bloccherà il gioco se apri il NooBoo Shop. Per favore, fai attenzione!"
   },
@@ -1211,7 +1211,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam  RACCOMANDATE: Il Kit Disegno e il \"Tavolo da Lavoro per Bebé\" presente nella mod Toddler Creativity Pack di PandaSama",
-    "DLCIT": "NECESSARI: Gioco Base - Al Lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al Lavoro",
     "DescrizioneIT": "Con questa mod i bambini potranno sperimentare malattie pediatriche, infatti i Sims potranno chiamare un pediatra a casa per farli visitare oppure andare in clinica (rabbithole) per una semplice visita di controllo o per far diagnosticare i piccoli malati.",
     "NoteIT": null
   },
@@ -1227,7 +1227,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "Stanco di fare Fiki-Fiki nell’ombra o di aspettare una sua chiamata al telefono? Questa mod elimina finalmente le restrizioni burocratiche dell’Oltretomba, infatti potrai finalmente portare all’altare il Tristo Mietitore più sexy del quartiere senza dover usare trucchi.",
     "NoteIT": ""
   },
@@ -1243,7 +1243,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base - Vita da Genitori",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita da Genitori",
     "DescrizioneIT": "Introduce 8 tratti genitoriali (perfetto, naturalista, sportivo, creativo, nerd, religioso, amante della carriera, casalingo) che influenzano lo sviluppo dei bambini e le dinamiche familiari, offrendo una genitorialità più realistica e personalizzata.",
     "NoteIT": null
   },
@@ -1259,7 +1259,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Maggiori Interazioni di Gravidanza di LoryNa",
-    "DLCIT": "NECESSARI: Gioco Base - Vita da Liceali",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita da Liceali",
     "DescrizioneIT": "Questo è il negozio di maternità per la mod Maggiori interazioni in gravidanza.",
     "NoteIT": null
   },
@@ -1275,7 +1275,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod ha lo scopo di fornivi un primo supporto riguardo le altre mie mod. Nel caso in cui questo primo supporto non vi basti potete comunque mettervi in contatto con me su Discord.\nInoltre ho ideato questa mod anche per le persone che sono pigre come me, che quando sono nel bel mezzo di una partita non hanno la minima voglia di uscire, aprire il browser e cercare per la descrizione della mod per ricordarsi come funziona. Infatti tramite un semplice comando, se vorrete rinfrescarvi la memoria, verrete automaticamente indirizzati alla descrizione della mod scelta.",
     "NoteIT": null
   },
@@ -1291,7 +1291,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam - Mood Pack Mod di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod è un interpretazione di come i Sims bambini ed adolescenti iniziano a scoprire l'amore. La mod è divisa in 2 moduli così da permettervi di scegliere autonomamente se voler giocare sia con la parte che riguarda i bambini che adolescenti, oppure no.",
     "NoteIT": null
   },
@@ -1307,7 +1307,7 @@
     "DataTraduzione": null,
     "Categoria": "Varie",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Cosa non manca mai sulle tavole italiane a Natale? Pandoro e Panettone, ovviamente! In questa mod sono presenti 6 nuove ricette natalizie, 2 nuovi tratti.",
     "NoteIT": null
   },
@@ -1323,7 +1323,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": "Serve per il funzionamento di altre mod."
   },
@@ -1339,7 +1339,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco BAse",
+    "DLCIT": "OBBLIGATORI: Gioco BAse",
     "DescrizioneIT": "Il Custom Channel Injector è uno script che permette ai modder di aggiungere facilmente canali TV e stereo personalizzati al gioco. SERVE PER IL FUNZIONAMENTO DI ALTRE MOD",
     "NoteIT": "SERVE PER IL FUNZIONAMENTO DI ALTRE MOD"
   },
@@ -1355,7 +1355,7 @@
     "DataTraduzione": "02/11/2025",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "NECESSARIE Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge una campanello intelligente al gioco. Quando un Sim suona il campanello, il proprietario può scegliere di rispondere, ignorare o addirittura far fuggire il visitatore, creando situazioni divertenti e inaspettate con gli ospiti. La mod offre un tocco di realismo e interattività in più per le dinamiche sociali del gioco.",
     "NoteIT": null
   },
@@ -1371,7 +1371,7 @@
     "DataTraduzione": "02/11/2025",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base - Vita in Campagna",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita in Campagna",
     "DescrizioneIT": "Lascia che i tuoi amici della fattoria scorrazzino liberi! Mucche e lama sono finalmente separati dal loro rifugio per animali e possono vagare in giro come polli e conigli.",
     "NoteIT": null
   },
@@ -1387,7 +1387,7 @@
     "DataTraduzione": "02/11/2025",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51 - Universal Venue List di Basemental",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Ti permette di creare hotel personalizzati con camere per gli ospiti, servizio in camera e pulizia giornaliera. I Sims possono soggiornare, interagire nelle aree comuni e ricevere manutenzione su richiesta, rendendo le vacanze più immersive.",
     "NoteIT": null
   },
@@ -1403,7 +1403,7 @@
     "DataTraduzione": "06/03/2026",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La Plum Telephone Company è una mod per The Sims 4 che sostituisce gli smartphone con un telefono fisso funzionante. Permette chiamate, ricezione di telefonate casuali e nuove animazioni, mantenendo quasi tutte le interazioni del telefono originale del gioco.",
     "NoteIT": null
   },
@@ -1419,7 +1419,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod sblocca tutti gli oggetti CAS nascosti/bloccati del gioco! Assicurati di eliminare i file dai pacchetti che non ti appartengono! Questi oggetti vengono visualizzati come contenuti personalizzati, ma non lo sono! Basta rimuovere la mod quando hai finito e gli oggetti rimarranno sui Sims senza essere contrassegnati come cc. Si consiglia di non mantenere la mod mentre si è in modalità live.",
     "NoteIT": null
   },
@@ -1435,7 +1435,7 @@
     "DataTraduzione": "30/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod arricchisce le interazioni durante gli appuntamenti dei Sim. Durante un appuntamento, i giocatori possono scegliere se orientare l'incontro verso un semplice \"hookup\" o mantenere una relazione puramente amichevole, aggiungendo profondità alle dinamiche sociali e romantiche del gioco.",
     "NoteIT": null
   },
@@ -1451,7 +1451,7 @@
     "DataTraduzione": "31/08/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base\t",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La CPS Overhaul & Foster Home aggiunge a The Sims 4 un sistema completo di servizi sociali, affidamento e tutela dei minori.\nLa mod permette di affrontare situazioni in cui un bambino viene allontanato dalla propria famiglia, segnalare situazioni di possibile negligenza, cercare di riottenere la custodia dei propri figli e, dall'altra parte, diventare una famiglia affidataria.",
     "NoteIT": "CONFLITTI CON LE IMPOSTAZIONI:\n\nSe utilizzi la MCCC, NON attivare l'impostazione che permette di inserire i bambini trascurati in altre unità familiari, poiché entra in conflitto con questa mod (per ovvie ragioni). (Non ti perderai comunque nulla disattivandola, dato che questa mod dispone di sistemi propri per gestire queste situazioni)."
   },
@@ -1467,7 +1467,7 @@
     "DataTraduzione": "19/07/2025",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: • Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "La mod Curious Inquiries di Lumpinou aggiunge interazioni sociali con cui i tuoi Sims possono chiedere informazioni ad altri Sims su stati d’animo, personalità, famiglia, orientamento, storia, relazioni, gravidanza, traguardi e altro, rendendo la scoperta delle loro vite più immersiva e narrativa, senza ricorrere ai cheat.",
     "NoteIT": null
   },
@@ -1483,7 +1483,7 @@
     "DataTraduzione": "21/03/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod consente ai Sim di porre fine a un'amicizia in modo definitivo. Quando utilizzato, il livello di amicizia viene azzerato e il Sim interessato viene rimosso dal pannello delle relazioni, a meno che non esista anche una relazione romantica tra i due. La mod offre un maggiore controllo sulle dinamiche sociali dei Sim.",
     "NoteIT": null
   },
@@ -1499,7 +1499,7 @@
     "DataTraduzione": "06/09/2026",
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La mod Immortalize Moments permette di salvare screenshot dal gioco con testo personalizzato, accompagnati da dati come umore del Sim, lotto e orario. Le immagini possono essere visualizzate e condivise fuori dal gioco, creando un diario emozionale delle sessioni.",
     "NoteIT": null
   },
@@ -1515,7 +1515,7 @@
     "DataTraduzione": "14/02/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE:  • Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "La mod Law & Disorder di Lumpinou è un ampio sistema di crimine e giustizia in stile Maxis-Match: introduce reati, arresti, indagini, processi e conseguenze reali per le azioni illegali dei tuoi Sims. Polizia, avvocati e tribunali rendono il gameplay più intenso, drammatico e narrativo, con risultati che influenzano profondamente la vita dei tuoi sim.",
     "NoteIT": null
   },
@@ -1531,7 +1531,7 @@
     "DataTraduzione": "11/11/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod introduce una rappresentazione più inclusiva delle identità di genere e degli orientamenti sessuali nel gioco. Aggiunge nuove preferenze romantiche, interazioni e caratteristiche uniche per i Sim, offrendo un'esperienza più realistica e diversificata. La mod amplia le possibilità di narrazione e personalizzazione, rendendo le relazioni più sfumate e autentiche. ",
     "NoteIT": "ATTENZIONE: è stata aggiunta la Toolbox di Lumpinou come mod NECESSARIA"
   },
@@ -1547,7 +1547,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base - Colpo di Fulmine",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Colpo di Fulmine",
     "DescrizioneIT": "Questa mod consente ai giocatori di impostare le attrazioni e le avversioni dei Sim direttamente in modalità Live. Questa funzione è accessibile tramite l'opzione \"azioni\" sul proprio Sim o su altri presenti nel lotto. Ciò permette una personalizzazione più immediata delle dinamiche relazionali tra i personaggi. ",
     "NoteIT": null
   },
@@ -1563,7 +1563,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Colpo di Fulmine",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Colpo di Fulmine",
     "DescrizioneIT": "Questa mod aggiunge una nuova funzionalità romantica per i Sim adolescenti. Con il Cupid's Corner, i teen possono esplorare nuove dinamiche sociali e relazionali, interagendo con altri adolescenti in modo speciale. La mod offre una personalizzazione avanzata dei legami romantici e amplifica le esperienze di gioco, aggiungendo più profondità alle connessioni e agli appuntamenti tra i giovani Sim.",
     "NoteIT": null
   },
@@ -1579,7 +1579,7 @@
     "DataTraduzione": "24/04/2023",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Cresciamo Insieme",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Cresciamo Insieme",
     "DescrizioneIT": "Questa mod aggiungere o rimuovere qualsiasi pietra miliare per i Sim, indipendentemente dall'età o dallo stato attuale. Questa funzionalità permette una personalizzazione avanzata delle esperienze dei Sim, facilitando la gestione dei traguardi mancanti o desiderati. È compatibile con le pietre miliari originari del gioco o aggiunti da altri mod.",
     "NoteIT": null
   },
@@ -1595,7 +1595,7 @@
     "DataTraduzione": "11/07/2023",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Cresciamo Insieme",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Cresciamo Insieme",
     "DescrizioneIT": "Questa mod aggiunge oltre 50 pietre miliari personalizzate al gioco, alcune delle quali retroattive. Inoltre, sviluppa ulteriormente il comportamento di alcuni traguardi originali del gioco, offrendo una maggiore varietà e profondità nelle esperienze dei Sim. Questa mod arricchisce le dinamiche di gioco, permettendo ai giocatori di esplorare nuove sfide e obiettivi per i loro personaggi.",
     "NoteIT": null
   },
@@ -1611,7 +1611,7 @@
     "DataTraduzione": "03/03/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre Mod.",
     "NoteIT": null
   },
@@ -1627,7 +1627,7 @@
     "DataTraduzione": "01/02/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Con questa mod, i Sim avranno delle Preferenze di Relazione (esclusiva o non esclusiva) e possono vivere la loro vita romantica ideale. Possono chiedere di aprire la relazione al partner, il che può significare diventare poliamorosi, avere una relazione aperta o semplicemente qualsiasi cosa desiderino! Le definizioni di queste relazioni sono volutamente vaghe, libere e aperte. ",
     "NoteIT": ""
   },
@@ -1643,7 +1643,7 @@
     "DataTraduzione": "04/10/2024",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod consente ai Sim di praticare diverse religioni, interagendo con altri Sim all'interno della stessa comunità religiosa. Questa funzionalità arricchisce le dinamiche sociali e culturali del gioco, offrendo nuove opportunità di interazione e sviluppo per i personaggi.",
     "NoteIT": null
   },
@@ -1659,7 +1659,7 @@
     "DataTraduzione": "23/11/2023",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox - Mood Pack Mod di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce una nuova abilità romantica, consentendo ai Sim di sviluppare e approfondire le loro relazioni amorose. Questa abilità offre nuove interazioni romantiche e stati d'animo, arricchendo l'esperienza di gioco e permettendo una personalizzazione più profonda delle dinamiche sentimentali tra i personaggi.",
     "NoteIT": null
   },
@@ -1675,7 +1675,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": " NECESSARI: Gioco Base - Colpo di Fulmine",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Colpo di Fulmine",
     "DescrizioneIT": "MarkInMenus: Ti mostra  quali interazioni un Sim sa  essere allineate o contrarie allo stile romantico dell'altro Sim. AffectAutonomy: dice ai Sims di NON eseguire autonomamente interazioni che sanno essere contrarie allo stile romantico dell'altro Sim.",
     "NoteIT": null
   },
@@ -1691,7 +1691,7 @@
     "DataTraduzione": "04/12/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: RPO M00 Core Library di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Arricchisce le dinamiche di relazione e gravidanza, aggiungendo nuove interazioni, emozioni e opzioni per rendere l'esperienza di gioco più realistica e immersiva.\n\n\n",
     "NoteIT": "AGGIORNATO: M00 "
   },
@@ -1707,7 +1707,7 @@
     "DataTraduzione": "07/03/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce interazioni sociali speciali che permettono ai Sim di esprimere sentimenti o commenti specifici verso altri Sim. Queste interazioni includono opzioni come \"Dire qualcosa di amichevole\", \"Dire qualcosa di divertente\" o \"Dire qualcosa di negativo\". Questa funzionalità arricchisce le dinamiche sociali del gioco, offrendo maggiore varietà nelle conversazioni tra i personaggi.",
     "NoteIT": null
   },
@@ -1723,7 +1723,7 @@
     "DataTraduzione": "03/04/2023",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Toolbox di Lumpinou",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod ti permettere di scegliere se far partorire subito o se di affrontare una normale gravidanza i sim quando scelgono di avere un bambino con surrogazione artificale.",
     "NoteIT": null
   },
@@ -1739,7 +1739,7 @@
     "DataTraduzione": "01/08/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "La mod Talents & Weaknesses di Lumpinou introduce un sistema di talenti e debolezze che influenza il comportamento e le abilità dei tuoi Sims. Ogni Sim può avere punti di forza unici e vulnerabilità realistiche che modificano performance, relazioni e progressi. Questo rende ogni personaggio più profondo, dinamico e diverso, arricchendo la narrazione e il gameplay quotidiano.",
     "NoteIT": null
   },
@@ -1755,7 +1755,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod di Lumpinou",
     "NoteIT": "Serve per il funzionamento di altre mod di Lumpinou."
   },
@@ -1771,7 +1771,7 @@
     "DataTraduzione": "19/07/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce nuove animazioni romantiche, arricchendo le interazioni tra i Sim. Queste animazioni offrono momenti più intimi e realistici, migliorando l'esperienza di gioco.",
     "NoteIT": null
   },
@@ -1787,7 +1787,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base ",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La mod Auto Shorter Teens rende automaticamente più bassi i Sims adolescenti creati in CAS o che lo diventeranno durante il gioco, ripristinando l’altezza normale al passaggio di età a giovane adulto.",
     "NoteIT": null
   },
@@ -1803,7 +1803,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": ""
   },
@@ -1819,7 +1819,7 @@
     "DataTraduzione": "17/05/2026",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: midnitetech_modlibrary di Midnitetech",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge la carriera (rabbithole) da Agente Immobiliare.",
     "NoteIT": ""
   },
@@ -1835,7 +1835,7 @@
     "DataTraduzione": "24/03/2024",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Consente ai Sim di sposarsi senza la necessità di romanticismo, offrendo tre modalità diverse: Matrimoni tra Famiglie: organizza matrimoni tra membri della famiglia attiva e quelli di un'altra famiglia. Matrimoni Individuali: organizza matrimoni per un Sim selezionato con un membro di un'altra famiglia. Matrimoni di Convenienza: consente a un Sim di sposare un altro Sim a scelta, senza romanticismo.",
     "NoteIT": null
   },
@@ -1851,7 +1851,7 @@
     "DataTraduzione": null,
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La mod aggiunge scale a chiocciola funzionali con animazioni che i Sim usano normalmente per spostarsi tra i piani, senza il sistema di teletrasporto dell’ascensore. Queste scale si comportano come quelle EA, permettendo passaggi continui su più piani. Ci sono alcune limitazioni beta e animazioni incomplete per bambini/animali.",
     "NoteIT": null
   },
@@ -1867,7 +1867,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod salta il popup delle Storie CAS che appare per la prima volta quando si entra nella \"Nuova Partita\" ti porta direttamente al CAS.",
     "NoteIT": null
   },
@@ -1899,7 +1899,7 @@
     "DataTraduzione": null,
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Hobby & Attività",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Hobby & Attività",
     "DescrizioneIT": "Questa mod aggiunge 130 nuovi loghi/icone per le piccole imprese, ci sono 2 versioni: una loghi + icone e una solo loghi, ne va messa solo una.",
     "NoteIT": null
   },
@@ -1915,7 +1915,7 @@
     "DataTraduzione": "02/09/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Porta il tuo piccolo sempre con te grazie a questa adorabile mod di PandaSama! Aggiunge una nuova cesta portatile funzionale che permette ai Sim di sistemare il neonato al suo interno, prendersene cura e portarlo con sé anche fuori dal lotto.",
     "NoteIT": ""
   },
@@ -1931,7 +1931,7 @@
     "DataTraduzione": "04/12/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Al Lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al Lavoro",
     "DescrizioneIT": "Aggiunge opzioni più realistiche e dettagliate per il parto dei Sims. Include nuove modalità di nascita come il parto naturale, il cesareo e il parto in acqua, con animazioni, interazioni e reazioni più immersive. I Sims possono ricevere supporto dai partner o dai medici e vivere un'esperienza più realistica e personalizzata del parto.",
     "NoteIT": "VERSIONE della TRADUZIONE utilizzabile ANCHE per chi usa la mod in accesso anticipato."
   },
@@ -1947,7 +1947,7 @@
     "DataTraduzione": "27/08/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge eventi narrativi casuali e altamente drammatici, pensati per rendere il gameplay più realistico. Include scenari come bambini abbandonati, fughe da casa, affidi temporanei, indagini della polizia e reunion familiari, con nuove interazioni, animazioni personalizzate e scelte che influenzano la storia dei Sims. Alcuni eventi possono avvenire casualmente oppure essere attivati manualmente dal giocatore tramite i trucchi.\nIl modulo “Runaway Child”, permette invece ai figli o adolescenti di scappare di casa. Il giocatore deve cercarli usando volantini, social network o chiamando la polizia, mentre i Sims affrontano reazioni emotive come tristezza e senso di colpa. Anche questo evento può essere casuale oppure attivato manualmente.",
     "NoteIT": ""
   },
@@ -1963,7 +1963,7 @@
     "DataTraduzione": "06/03/2026",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "NECESSARIE: I CC contenuti nella cartella: Childbirth Mod CC richiedono la mod → Child Birth Mod di Pandasama",
-    "DLCIT": "NECESSARI: Gioco base • Il lettino visite richiede → Al Lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco base • Il lettino visite richiede → Al Lavoro",
     "DescrizioneIT": "Hospital CC Pack di Pandasama aggiunge un set completo di arredi e decorazioni ospedaliere moderne per creare ospedali e cliniche più accoglienti in The Sims 4. Alcuni CC sono funzionali. Tutti gli oggetti possono essere trovati cercando \"hospital pack\" o \"pandasama\".",
     "NoteIT": ""
   },
@@ -1979,7 +1979,7 @@
     "DataTraduzione": "30/06/2023",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questo trampolino può essere utilizzato da bambini e neonati, soddisfa il loro bisogno di divertimento  e aumenta anche le loro capacità  motorie/movimento.",
     "NoteIT": null
   },
@@ -1995,7 +1995,7 @@
     "DataTraduzione": "14/03/2023",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questo fasciatoio può essere utilizzato solo da adolescenti, anziani e bambini piccoli.",
     "NoteIT": null
   },
@@ -2011,7 +2011,7 @@
     "DataTraduzione": "07/03/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51  ATTENZIONE: Va in conflitto con Steady Sit & Seat Any Sim di Amellce. Sovrascrive 288595, entrerà in conflitto con qualsiasi mod che sovrascrive anche questa messa a punto",
-    "DLCIT": "NECESSARI: Gioco base ",
+    "DLCIT": "OBBLIGATORI: Gioco base",
     "DescrizioneIT": "Con questa mod, i sims dei bebè potranno sedersi e dormire sul letto matrimoniale con i loro genitori.",
     "NoteIT": null
   },
@@ -2027,7 +2027,7 @@
     "DataTraduzione": "19/03/2023",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge 4 nuovi cc funzionali: Roccie in Pila, è un oggetto solo per i più piccoli ed è disponibile in 7 campioni. Xilofono, i bambini potranno suonare delle bellissime melodie questo oggetto è legato all'abilità di pensiero. Forniture per disegno per bambini piccoli, ci sono in totale 8 disegni che un bambino può fare da solo. Stazione di bricolage per bambini piccoli, ci sono in totale 5 cose che possono creare, ognuna delle quali si sblocca con un livello di abilità di immaginazione più alto.",
     "NoteIT": null
   },
@@ -2043,7 +2043,7 @@
     "DataTraduzione": "30/06/2023",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge 2 oggetti cc funzionali: Tunnel gioco per bambini piccoli, è disponibile in un totale di 12 campioni e aumenta la sua abilità di movimento. Kit per il trucco, è disponibile in 6 swatch diversi e aumenta la loro capacità di immaginazione.",
     "NoteIT": null
   },
@@ -2059,7 +2059,7 @@
     "DataTraduzione": "30/06/2023",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge 4 cc oggetti funionali: Cavallo a Dondolo, i sims di  tutte le età  possono cavalcare il cavallo a dondolo. Materassino per Dormire, questo è un oggetto solo per bambini piccoli ed è disponibile in 7 campioni. Sedia a Dondolo, è disponibile in 7 campioni i bambini piccoli possono giocare sull'altalena funziona anche come una sedia normale, quindi i Sims di tutte le età possono sedercisi e leggere o mangiare. Canestro da Basket per Bambini, potranno giocare con il basket e aumentare l'abilità del movimento.\n",
     "NoteIT": null
   },
@@ -2075,7 +2075,7 @@
     "DataTraduzione": "30/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge un sistema realistico di salute mentale per i Sims. Introduce stati emotivi come ansia, depressione e attacchi di panico, insieme a nuove interazioni, terapie e opzioni per migliorare il benessere mentale. I Sims possono praticare la meditazione, assumere farmaci prescritti e consultare uno psicologo, rendendo il gameplay più profondo e realistico.",
     "NoteIT": null
   },
@@ -2091,7 +2091,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam - The Custom Preferences di Zerbu",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "La mod Personalities+ di Plumlace arricchisce The Sims 4 con tratti di personalità più realistici e dinamici. I Sims sviluppano comportamenti unici, interessi autentici e reazioni emotive credibili. Include nuove interazioni sociali, opinioni autonome su altri Sims e sistemi di compatibilità personalizzati.",
     "NoteIT": null
   },
@@ -2107,7 +2107,7 @@
     "DataTraduzione": "31/03/2024",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge 2 cornici per i ritratti di famiglia, dove potrai cambiare posa, vestiti e tanto altro.",
     "NoteIT": null
   },
@@ -2123,7 +2123,7 @@
     "DataTraduzione": "29/03/2026",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge oltre 10 nuovi oggetti fotografici, potrai scattare le foto ai tuoi sim e creare un bellissimo quadro, polaroid, calendario e tanto altro.",
     "NoteIT": null
   },
@@ -2139,7 +2139,7 @@
     "DataTraduzione": "12/09/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge eventi drammatici e situazioni spontanee nel mondo di gioco. I Sims NPC possono litigare, tradire, essere rapinati o persino chiedere aiuto in strada. Il giocatore può intervenire o lasciare che il caos si sviluppi da solo, rendendo il gameplay più imprevedibile e realistico.",
     "NoteIT": null
   },
@@ -2155,7 +2155,7 @@
     "DataTraduzione": "15/05/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge nuove interazioni romantiche più intense e realistiche. I Sims possono abbracciarsi in modo più passionale, scattare foto romantiche, ballare dolcemente e persino eseguire il \"dip kiss\" (bacio con inclinazione). Questa mod rende le relazioni più coinvolgenti e cinematografiche.",
     "NoteIT": null
   },
@@ -2171,7 +2171,7 @@
     "DataTraduzione": "04/09/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce un sistema avanzato di celebrità, permettendo ai Sims di diventare famosi come influencer, attori o cantanti. Aggiunge follower sui social, paparazzi, guardie del corpo e nuove interazioni legate alla notorietà, rendendo l’ascesa alla fama più dettagliata e realistica.",
     "NoteIT": null
   },
@@ -2187,7 +2187,7 @@
     "DataTraduzione": "10/03/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge un'interazione romantica in cui i Sims possono sdraiarsi insieme a guardare il cielo. Questo momento intimo rafforza le relazioni e crea un’atmosfera più dolce e cinematografica per le coppie.",
     "NoteIT": null
   },
@@ -2203,7 +2203,7 @@
     "DataTraduzione": "07/02/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge l'interazione del ballo lento romantico. I Sims possono ballare teneramente con il partner, abbracciarsi durante il ballo e creare momenti intimi, perfetti per matrimoni, appuntamenti o serate speciali.",
     "NoteIT": null
   },
@@ -2219,7 +2219,7 @@
     "DataTraduzione": "05/08/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Offre un controllo avanzato sull'albero genealogico, permettendo di creare, modificare o rimuovere legami familiari, correggere errori di parentela e personalizzare la discendenza dei Sims in modo semplice e rapido.",
     "NoteIT": null
   },
@@ -2235,7 +2235,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nerssuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod aggiunge una voce di menu \"Imballa nella cassa\" a tutti gli oggetti del gioco (con alcune eccezioni) che non possono essere inseriti normalmente nell'inventario. Per imballare gli oggetti: Vai in modalità compra/costruisci, cerca la voce \"cassa da imballaggio\" e posziona la cassa nel lotto. Torna in modalità vivi, clicca sulla cassa e scegli l'opzione \"abilita imballaggio\". Ora cliccando sugli oggetti troverai l'opzione \"metti nella cassa\". Attenzione, se non è consentito posizionare una cassa nel lotto, la mod non può essere utilizzata.",
     "NoteIT": "Causa un errore (File Lastexception) quando si clicca su un cane o si ha un cane in casa."
   },
@@ -2251,7 +2251,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge un menu per impostare il filtro a tutti i dipinti creati dai sim per renderli più chiari nel gioco, come se fossero delle foto.",
     "NoteIT": null
   },
@@ -2267,7 +2267,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Serve per il funzionamento di altre mod",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": "Serve per il funzionamento di altre mod."
   },
@@ -2283,7 +2283,7 @@
     "DataTraduzione": "02/08/2025",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: • XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "NECESSARI: • Gioco Base",
+    "DLCIT": "OBBLIGATORI: • Gioco Base",
     "DescrizioneIT": "La mod Take a Nap with Infant di Simkatu permette ai tuoi Sims di addormentarsi insieme al lattante per fare un sonnellino condiviso. Aggiunge animazioni interattive dolci e realistici momenti di cura, rafforzando i legami familiari e rendendo l’esperienza con i bimbi piccoli più tenera, naturale e immersiva nel gioco quotidiano.",
     "NoteIT": null
   },
@@ -2299,7 +2299,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Filtra le informazioni dei tuoi Sims con nuove categorie. Personalità: tratti del Sim, stili di vita, valori del personaggio, poteri fantasma e moduli robot. Preferenze: Mi piace e non mi piace e Preferenze relazionali. Risultati e crescita: traguardi raggiunti, titoli di studio conseguiti e buoni propositi. Posizione pubblica: immagine pubblica e reputazione della fazione. nArmonia interiore: fortuna ed equilibrio. Piani d'azione di quartiere.",
     "NoteIT": null
   },
@@ -2315,7 +2315,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Immersive World Map che punta a rendere la mappa di gioco più coinvolgente e piacevole da utilizzare. Migliora l’esperienza visiva durante la selezione e la navigazione tra i diversi mondi, offrendo un aspetto più immersivo rispetto alla mappa originale.",
     "NoteIT": "- I mondi dei pacchi che non possiedi appariranno comunque sulla mappa a colori pieni; Semplicemente non riuscirai a cliccarci sopra.\n- IN CONFLITTO CON LA MOD: Better World Select di SimMattically\n- LEGGI IN DESCRIZIONE DELLA PAGINA DEL MODDER per avere le info complete."
   },
@@ -2331,7 +2331,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Il Menu principale 3 è stato rinnovato con un look nuovo di zecca, tonnellate di miglioramenti della qualità della vita e sfondi personalizzati completamente modulari che potete creare e condividere, tutti realizzati per adattarsi al vostro stile.",
     "NoteIT": null
   },
@@ -2347,7 +2347,7 @@
     "DataTraduzione": "05/10/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce un sistema di allenamento e benessere fisico focalizzato sulla salute mentale e fisica. Con questa mod, i Sims possono partecipare a sessioni di esercizi che combinano attività fisiche come yoga e meditazione, promuovendo uno stile di vita sano e equilibrato.",
     "NoteIT": null
   },
@@ -2395,7 +2395,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Introduce una gestione più realistica dei capelli dei Sims, permettendo loro di mantenere e curare i propri capelli in modo naturale, senza l'uso di trattamenti chimici. Include opzioni per avere capelli più sani e realistici, con nuove interazioni per la cura dei capelli, come shampoo e trattamenti naturali, promuovendo uno stile di vita \"organico\" e più autentico.",
     "NoteIT": null
   },
@@ -2411,7 +2411,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "I Sims possono ammalarsi di varie malattie e debellarle con trattamenti specifici, che vanno da farmaci a rimedi casalinghi. Inoltre, possono sperimentare sintomi più realistici, come febbre o mal di testa, e il sistema sanitario diventa più dettagliato, con la possibilità di curarsi da un medico o recarsi in ospedale.",
     "NoteIT": null
   },
@@ -2427,7 +2427,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Migliora e amplia il sistema immobiliare nel gioco. Con questa mod, i Sims possono gestire una carriera nel settore immobiliare, acquistando, vendendo e affittando proprietà.",
     "NoteIT": null
   },
@@ -2443,7 +2443,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questo componente aggiuntivo rinnoverà il sistema di fatturazione di EA separando Acqua e fognatura, Elettricità, Rifiuti, Cavo, Internet, Cellulare e Tasse sulla proprietà. Ogni bolletta crea un effetto negativo se non pagata. Questa aggiunta fornirà anche un ulteriore supporto per le famiglie a basso reddito o per le famiglie che hanno visto un cambiamento nelle circostanze.",
     "NoteIT": null
   },
@@ -2459,7 +2459,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Financial Center è una mod adiacente di SNBank che porta una banca fisica nel gioco. I tuoi Sims potranno ora accedere alle opzioni SNB e altro di persona. Questo mantiene l'opzione off-the-grid in cui non hai bisogno di usare il cellulare del tuo Sim per ogni servizio SNB.",
     "NoteIT": null
   },
@@ -2475,7 +2475,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod intende creare un esteso sistema finanziario/bancario simile a quello che noi umani abbiamo nella vita reale. Con l'ultima funzionalità aggiungere e potenzia le tue trame nel gioco o persino riproduce qualsiasi situazione finanziaria che sia limitata solo alla tua immaginazione. ",
     "NoteIT": null
   },
@@ -2491,7 +2491,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna ",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Prefer Tables When Eating di Simularity fa scegliere autonomamente ai Sim un tavolo da pranzo quando mangiano, evitando divani, scrivanie o pasti in piedi. Basta installarla nella cartella Mods: funziona subito. Nel download è incluso anche un pacchetto opzionale “Don’t Get Up” che li fa restare seduti dopo il pasto, finché non li comandi.",
     "NoteIT": "ATTENZIONE: Nella zip troverete un file Opzionale \"simularity-dont-getup.package\". Potete decidere se tenerlo o rimuoverlo, in base alle vostre esigenze. "
   },
@@ -2507,7 +2507,7 @@
     "DataTraduzione": "13/06/2026",
     "Categoria": "Utilità",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base - Vita da Liceali",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita da Liceali",
     "DescrizioneIT": "Ti permette di scegliere i compagni di classe.",
     "NoteIT": null
   },
@@ -2523,7 +2523,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Healthcare Redux di Adeepindigo",
-    "DLCIT": "NECESSARI: Gioco Base - Al Lavoro",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Al Lavoro",
     "DescrizioneIT": "Rallenta il sistema di cura introdotto dalla Healthcare Redux. Questo significa che malattie e infortuni richiederanno più tempo per essere trattati e guariti, rendendo l'esperienza sanitaria nel gioco più realistica e impegnativa.",
     "NoteIT": null
   },
@@ -2539,7 +2539,7 @@
     "DataTraduzione": "30/05/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge una maggiore probabilità di far nascere gemelli durante il parto. La mod rende più frequente la possibilità di avere gemelli, introducendo nuove opzioni e interazioni legate alla gravidanza e alla nascita. Inoltre, migliora l'esperienza del parto multiplo, rendendo il processo più realistico e interessante per i giocatori che desiderano aggiungere più dinamiche familiari nel gioco.",
     "NoteIT": ""
   },
@@ -2555,7 +2555,7 @@
     "DataTraduzione": "",
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento delle Mod della serie Mega Interactions di SonozakiSisters e Katie Mods",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2571,7 +2571,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Espandi l'amicizia e rendi queste relazioni più profonde, con nuove 47 interazioni suddivise in:  Supporto Emotivo, Lamentati, Chiacchiera e Complimenti. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2587,7 +2587,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Rendi le tue relazioni amorose più profonde e realistiche, con nuove interazioni suddivise in: Romantico, Impara a Conoscere, Complimenti e Frasi d'Approccio, Discuti della Relazione, Da Amici ad Amanti, Da Nemici ad Amanti, Litiga e Lascia. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2603,7 +2603,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Rendi le tue relazioni amorose più profonde e realistiche, con nuove interazioni. Rispetto all'originale la mod terrà conto anche dei Pacchetti Colpo di Fulmine e Cresciamo Insieme, considerando le personalità e i gusti dei Sim. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2619,7 +2619,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Approfondisci e rendi più tenera la relazione tra genitori e figli , con nuove 54 interazioni suddivise in: Impara a Conoscere, Affetto, Rassicura e Loda. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2635,7 +2635,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Vita sull'Isola",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Vita sull'Isola",
     "DescrizioneIT": "Amplia e migliora il sistema delle sirene nel gioco. La mod aggiunge nuove abilità, tratti e interazioni per le sirene, permettendo loro di vivere in modo più dinamico e immersivo. Le sirene possono ora interagire con l'ambiente in modi unici, come influenzare il mare, modificare il loro aspetto e creare nuove storie legate alla loro vita acquatica. Inoltre, la mod offre una maggiore personalizzazione e un'esperienza di gioco più ricca per chi ama giocare con le sirene.",
     "NoteIT": null
   },
@@ -2651,7 +2651,7 @@
     "DataTraduzione": "08/03/2025",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Espande e arricchisce il sistema dei Plantsims. La mod introduce nuove interazioni, abilità e opzioni per i Plantsims, consentendo loro di vivere in modo più dettagliato e dinamico. I Sims possono ora coltivare la loro vita vegetale con nuove piante, potenziare le loro abilità naturali e sperimentare diversi aspetti del loro stato vegetale, migliorando l'esperienza di gioco per chi ama i Sims \"non convenzionali\".",
     "NoteIT": null
   },
@@ -2667,7 +2667,7 @@
     "DataTraduzione": "11/04/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base - Regno della Magia",
+    "DLCIT": "OBBLIGATORI: Gioco Base - Regno della Magia",
     "DescrizioneIT": "Introduce un'interessante rivalità tra fate e streghe. Con questa mod, i Sims possono scegliere se essere fate o streghe, ognuna con le proprie abilità uniche e poteri speciali. La mod arricchisce il gioco con nuove interazioni, magie e storie, creando una dinamica di conflitto e alleanze tra le due fazioni. Inoltre, permette di esplorare e approfondire la lore di fate e streghe in modo più coinvolgente e dettagliato.",
     "NoteIT": null
   },
@@ -2683,7 +2683,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: Gioco Base RACCOMANDATI: Al Lavoro, Cani & Gatti, Mangiamo Fuori",
+    "DLCIT": "OBBLIGATORI: Gioco Base RACCOMANDATI: Al Lavoro, Cani & Gatti, Mangiamo Fuori",
     "DescrizioneIT": "Con questa mod i tuoi sims possono aprire il loro negozio online! Grazie all'azienda Outside the Box, i Sims possono creare liberamente le proprie vetrine e vendere vari oggetti online e fare dei simoleon. Prima di poter fare tutto questo però, dovrete affrontare varie tappe. ",
     "NoteIT": null
   },
@@ -2699,7 +2699,7 @@
     "DataTraduzione": "",
     "Categoria": "Carriere",
     "MODIT": "NECESSARIE: Core Library di Lot 51",
-    "DLCIT": "NECESSARI: • Gioco Base • Nuove Stelle  RACCOMANDATI: • Vita da Liceali • Vita Universitaria",
+    "DLCIT": "OBBLIGATORI: • Gioco Base • Nuove Stelle RACCOMANDATI: • Vita da Liceali • Vita Universitaria",
     "DescrizioneIT": "World Tour Mod V2 amplia il gameplay musicale di The Sims 4, permettendo ai Sim di diventare artisti indipendenti o firmare contratti discografici, pubblicare musica, fare tour, gestire streaming e reputazione. Inoltre, include un modulo opzionale che permette ai tuoi Sim di creare e gestire vere band, con membri, dinamiche di gruppo, tour e persino litigi o separazioni.",
     "NoteIT": null
   },
@@ -2715,7 +2715,7 @@
     "DataTraduzione": "13/10/2026",
     "Categoria": "Oggetti Funzionali",
     "MODIT": "NECESSARIE: Core Library di Lotto 51",
-    "DLCIT": "NECESSARI: Gioco BAse -  Stagioni",
+    "DLCIT": "OBBLIGATORI: Gioco BAse - Stagioni",
     "DescrizioneIT": "InScents aggiunge 6 fragranze autunnali che rendono la casa più accogliente. I Sims reagiranno agli incensi in modo diverso in base alla stagione e alla loro natura soprannaturale: generalmente li apprezzeranno in autunno, mentre nelle altre stagioni potrebbero esserne infastiditi. I Sims macabri, invece, li adoreranno sempre!",
     "NoteIT": ""
   },
@@ -2731,7 +2731,7 @@
     "DataTraduzione": null,
     "Categoria": "Carriere",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Consente ai Sim di assumere più di un lavoro contemporaneamente, senza limiti. Grazie a questo mod, puoi far lavorare i tuoi Sim in diverse carriere o svolgere più attività a tempo parziale, offrendo maggiori opportunità di guadagno e una gestione più dinamica delle loro vite professionali.",
     "NoteIT": "Provoca errori di tipo LE quando i Sim nobili con più lavori aprono il telefono mentre il vantaggio dinastico \"Organizza promozione\" è attivo. L'errore di tipo LE scompare quando i vantaggi vengono resettati o quando il Sim nobile ha una sola carriera. [Confermato da tester affidabili]"
   },
@@ -2747,7 +2747,7 @@
     "DataTraduzione": "19/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Amplia le dinamiche sociali e romantiche in The Sims 4, introducendo nuove opzioni come il ciclo mestruale, la fertilità, i desideri sessuali, le preferenze romantiche e altro ancora. Questo mod rende le relazioni tra i Sim più realistiche, personalizzabili e varie, aggiungendo anche nuove interazioni e emozioni legate alla sessualità e alla salute.",
     "NoteIT": null
   },
@@ -2763,7 +2763,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Questa mod rimuove tutte le restrizioni di tempo sulle simulazioni EA.",
     "NoteIT": ""
   },
@@ -2779,7 +2779,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Migliora l'esperienza di costruzione in The Sims 4, offrendo accesso a tutti gli oggetti nel catalogo senza filtri e semplificando la gestione degli oggetti già posizionati. Perfetto per una costruzione più veloce e intuitiva!",
     "NoteIT": null
   },
@@ -2795,7 +2795,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Migliora la gestione degli errori nel gioco, rilevando e segnalando automaticamente eventuali problemi con dettagli chiari e precisi. Ideale per chi utilizza molti mod, aiuta a identificare rapidamente le cause di crash o malfunzionamenti, permettendo di risolvere gli errori in modo semplice ed efficiente.",
     "NoteIT": null
   },
@@ -2811,7 +2811,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "ModGuard blocca i vettori di virus più comuni, traccia il file mod che ha tentato di scaricarlo, ti avvisa e condivide il nome della mod con il team in modo che gli account dei modder compromessi possano essere avvisati il ​​prima possibile.",
     "NoteIT": null
   },
@@ -2827,7 +2827,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Better BuildBuy di TwistedMexi",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Permette di spostare, ruotare e ridimensionare gli oggetti in modi impossibili con gli strumenti di gioco standard, offrendo una maggiore libertà creativa per costruzioni più dettagliate e personalizzate. Ideale per i giocatori che vogliono portare la loro creatività a un livello superiore!",
     "NoteIT": ""
   },
@@ -2843,7 +2843,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge gli slider per poter modificare il colore ai capelli, vestiti e accessori.",
     "NoteIT": " "
   },
@@ -2939,7 +2939,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Aggiunge più colonne in CAS da 3 a 6, attenzione ne va scelta solo una.",
     "NoteIT": null
   },
@@ -2955,7 +2955,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Semplifica l'interfaccia utente, consentendo di modificare facilmente le statistiche del gioco, come denaro, bisogni dei Sim, età e molto altro, direttamente tramite clic sulla schermata. Con questa estensione, puoi risparmiare tempo e personalizzare l’esperienza di gioco in modo rapido e intuitivo!",
     "NoteIT": ""
   },
@@ -2971,7 +2971,7 @@
     "DataTraduzione": "16/06/2026",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Permette di personalizzare le preferenze dei Sim in modo più dettagliato, aggiungendo opzioni extra come gusti e avversioni su cibi, stili di abbigliamento, attività e molto altro.",
     "NoteIT": null
   },
@@ -2987,7 +2987,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "ATTENZIONE va usata una sola Venue List",
-    "DLCIT": "NECESSARI: Gioco Base",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
     "DescrizioneIT": "Permette di modificare facilmente le caratteristiche delle lotti del gioco, come la loro tipologia e funzionalità. Con questo mod, puoi trasformare qualsiasi lotto in un luogo adatto a eventi specifici, come ristoranti, discoteche o biblioteche, senza dover creare un nuovo lotto da zero. Un modo semplice per espandere le possibilità di gioco e personalizzare l’esperienza!",
     "NoteIT": null
   },
