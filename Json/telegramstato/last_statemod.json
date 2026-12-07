@@ -491,7 +491,7 @@
     "DataTraduzione": "29/07/2026",
     "Categoria": "Utilità",
     "MODIT": "Serve per il funzionamento di altre mod",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod di Annasiims",
     "NoteIT": ""
   },
@@ -507,7 +507,7 @@
     "DataTraduzione": "01/07/2026",
     "Categoria": "Gameplay",
     "MODIT": "NECESSARIE: XML Injector di Scumbumbo/Triplis/LittleMsSam - Mood Pack di Lumpinou - GenPie Menù di A𝗇𝗇𝖺𝗌𝗂𝗂𝗆𝗌  RACCOMANDATE: The Custom Preferences Mod di Zerbu",
-    "DLCIT": "RICHIESTI: Gioco base",
+    "DLCIT": "NECESSARI: Gioco base",
     "DescrizioneIT": "Zodiac Signs è una mod di AnnaSims che aggiunge al mondo di The Sims 4 il sistema dei segni zodiacali, arricchendo la personalità e la narrazione dei tuoi Sim. I Sim potranno avere un proprio segno zodiacale, scoprire segno lunare e ascendente, consultare oroscopi giornalieri e romantici, verificare la compatibilità con altri Sim e ottenere nuovi tratti ispirati allo zodiaco.",
     "NoteIT": ""
   },
@@ -2541,7 +2541,7 @@
     "MODIT": "NECESSARIE: Core Library di Lot 51",
     "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Aggiunge una maggiore probabilità di far nascere gemelli durante il parto. La mod rende più frequente la possibilità di avere gemelli, introducendo nuove opzioni e interazioni legate alla gravidanza e alla nascita. Inoltre, migliora l'esperienza del parto multiplo, rendendo il processo più realistico e interessante per i giocatori che desiderano aggiungere più dinamiche familiari nel gioco.",
-    "NoteIT": null
+    "NoteIT": ""
   },
   {
     "Author": "SonozakiSisters/Katie Mods",
@@ -2555,7 +2555,7 @@
     "DataTraduzione": "",
     "Categoria": "Varie",
     "MODIT": "Nessuna",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Serve per il funzionamento delle Mod della serie Mega Interactions di SonozakiSisters e Katie Mods",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2571,7 +2571,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Espandi l'amicizia e rendi queste relazioni più profonde, con nuove 47 interazioni suddivise in:  Supporto Emotivo, Lamentati, Chiacchiera e Complimenti. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2587,7 +2587,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Rendi le tue relazioni amorose più profonde e realistiche, con nuove interazioni suddivise in: Romantico, Impara a Conoscere, Complimenti e Frasi d'Approccio, Discuti della Relazione, Da Amici ad Amanti, Da Nemici ad Amanti, Litiga e Lascia. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2603,7 +2603,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Rendi le tue relazioni amorose più profonde e realistiche, con nuove interazioni. Rispetto all'originale la mod terrà conto anche dei Pacchetti Colpo di Fulmine e Cresciamo Insieme, considerando le personalità e i gusti dei Sim. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2619,7 +2619,7 @@
     "DataTraduzione": "02/06/2026",
     "Categoria": "Gameplay",
     "MODIT": "Core Library di Lot 51 - Mood Pack di Lumpinou - Requirements for Mega Interactions di SonozakiSisters e Katie Mods",
-    "DLCIT": "Gioco Base",
+    "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Approfondisci e rendi più tenera la relazione tra genitori e figli , con nuove 54 interazioni suddivise in: Impara a Conoscere, Affetto, Rassicura e Loda. Questa mod fa parte della serie Mega Interactions originariamente creata e supportata da KatieMods per poi essere stata ripresa da SonozakiSisters.",
     "NoteIT": "Il link per il download della mod rimanda al post Patreon di Sha, dove troverete la traduzione e  la GUIDA per l’installazione delle mod."
   },
@@ -2990,5 +2990,101 @@
     "DLCIT": "NECESSARI: Gioco Base",
     "DescrizioneIT": "Permette di modificare facilmente le caratteristiche delle lotti del gioco, come la loro tipologia e funzionalità. Con questo mod, puoi trasformare qualsiasi lotto in un luogo adatto a eventi specifici, come ristoranti, discoteche o biblioteche, senza dover creare un nuovo lotto da zero. Un modo semplice per espandere le possibilità di gioco e personalizzare l’esperienza!",
     "NoteIT": null
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Refreshed Moodlet Panel",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/refreshed-moodlet-panel",
+    "DataUltimaModifica": "30/11/2026",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "inclusa",
+    "DataTraduzione": "",
+    "Categoria": "Varie",
+    "MODIT": "Nessuna",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
+    "DescrizioneIT": "Questa mod modifica il pannello degli stati d'animo rendendolo più organizzato, si comporterà prorprio come una tendina, per mostrare o nascondere i moodlet",
+    "NoteIT": "Incompatibile con la mod Keep Buff/Moodlet Panel Always Open di Januksenkosketus e con qualsiasi altra mod che sovrascriva l'interfaccia utente di SimHub."
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Queue Guard",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/queue-guard",
+    "DataUltimaModifica": "28/10/2026",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "non necessaria",
+    "DataTraduzione": "",
+    "Categoria": "Bug Fix",
+    "MODIT": "Nessuna",
+    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DescrizioneIT": "Quando un'azione si blocca e viene prorposta all'infinito, lo risolve sbloccando il Sim",
+    "NoteIT": ""
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Send Text Overhaul",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/send-text-variety",
+    "DataUltimaModifica": "30/11/2026",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "inclusa",
+    "DataTraduzione": "",
+    "Categoria": "Gameplay",
+    "MODIT": "Core Library di Lot51",
+    "DLCIT": "OBBLIGATORI: Usciamo Insieme",
+    "DescrizioneIT": "Rivisita il sistema e le risposte che si riceve quando un sim invia un messaggio di testo relativo allo suo stato d'animo",
+    "NoteIT": ""
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Tidy Pie Menu",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/tidy-pie-menu",
+    "DataUltimaModifica": "30/11/2026",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "inclusa",
+    "DataTraduzione": "",
+    "Categoria": "Varie",
+    "MODIT": "Nessuna",
+    "DLCIT": "OBBLIGATORI: Gioco Base",
+    "DescrizioneIT": "Riorganizza il menu delle interazioni",
+    "NoteIT": ""
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Tidy Sim Info",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/hide-compatibility-descriptions",
+    "DataUltimaModifica": "03/04/2025",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "inclusa",
+    "DataTraduzione": "",
+    "Categoria": "Varie",
+    "MODIT": "Nessuna",
+    "DLCIT": "OBBLIGATORI: Cresciamo insieme OPPURE Colpo di fulmine",
+    "DescrizioneIT": "Rende più pulito il pannello di anteprima delle relazioni dei Sim",
+    "NoteIT": ""
+  },
+  {
+    "Author": "Tyjokr",
+    "ModName": "Open Apartments",
+    "Status": "compatibile",
+    "SiteLink": "https://www.curseforge.com/sims4/mods/open-apartments",
+    "DataUltimaModifica": "30/11/2026",
+    "Traduttore": null,
+    "LinkTraduzione": null,
+    "Translation": "non necessaria",
+    "DataTraduzione": "",
+    "Categoria": "Gameplay",
+    "MODIT": "Nessuna",
+    "DLCIT": "OBBLIGATORI: In affitto",
+    "DescrizioneIT": "In una casa in affitto, ora puoi portare il tuo Sim alla porta accanto senza la schermata di caricamento",
+    "NoteIT": ""
   }
 ]
