@@ -603,7 +603,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: • Gioco Base • Al Lavoro (se si usa la versione 3)",
+    "DLCIT": "<b>OBBLIGATORI:</b> • Gioco Base • Al Lavoro (se si usa la versione 3)",
     "DescrizioneIT": "Stanco di vedere i tuoi Sim correre al lavandino dopo ogni utilizzo del WC? Questa mod elimina il lavaggio automatico delle mani, lasciandoti piena libertà di decidere quando farlo. Disponibile in tre versioni, inclusa quella con disinfettante automatico!",
     "NoteIT": "Installa SOLO una delle 3 versioni disponibili."
   },
@@ -619,7 +619,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "OBBLIGATORIE: Core Library di Lot 51",
-    "DLCIT": "OBBLIGATORI: Gioco base - Stagioni",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base - Stagioni",
     "DescrizioneIT": "Festività senza sensi di colpa! Con questa mod, i tuoi Sim potranno ignorare le tradizioni festive senza diventare tristi e senza ricevere notifiche negative. Finalmente liberi di festeggiare come e quando vogliono!",
     "NoteIT": ""
   },
@@ -635,7 +635,7 @@
     "DataTraduzione": "",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco Base - Pulizie di Primavera Kit",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco Base - Pulizie di Primavera Kit",
     "DescrizioneIT": "Basta cercare l’aspirapolvere nell’inventario dei tuoi Sim! Con questa mod, gli aspirapolvere torneranno automaticamente al loro posto dopo ogni utilizzo, anche se le pulizie vengono interrotte. Più ordine e realismo nella vita quotidiana!",
     "NoteIT": ""
   },
@@ -651,7 +651,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "OBBLIGATORIE: Core Library di Lot 51",
-    "DLCIT": "OBBLIGATORI: Gioco Base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco Base",
     "DescrizioneIT": "Dai nuova vita alle amicizie dei tuoi Sim! Con questa mod potranno fare lunghe chiacchierate al telefono, uscire per un caffè, andare al cinema o cenare con gli amici, rafforzando i loro legami sociali senza doverli seguire ovunque!",
     "NoteIT": ""
   },
@@ -667,7 +667,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "OBBLIGATORIE: Core Library di Lot 51",
-    "DLCIT": "OBBLIGATORI: Gioco Base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco Base",
     "DescrizioneIT": "Poco spazio per un tavolo da scacchi? Con SimChess, i tuoi Sim potranno giocare a scacchi direttamente dal computer, migliorando l’abilità di Logica e aumentando il Divertimento, con tanto di animazioni personalizzate sullo schermo!",
     "NoteIT": ""
   },
@@ -763,7 +763,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base",
     "DescrizioneIT": "MCCC è una mod che offre un ampio controllo sul gameplay, permettendo di gestire le impostazioni del gioco, le dinamiche familiari e molte altre funzionalità avanzate.",
     "NoteIT": null
   },
@@ -779,7 +779,7 @@
     "DataTraduzione": "04/07/2026",
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base",
     "DescrizioneIT": "Gioca nei panni di qualsiasi sim: Passa senza problemi il controllo tra i tuoi sim domestici attivi e qualsiasi altro sim nel mondo di gioco. Questa mod per The Sims 4 ti consente di controllare i Sims e gli animali domestici di altre unità familiari, migliorando la flessibilità e la creatività nel tuo gameplay.",
     "NoteIT": null
   },
@@ -843,7 +843,7 @@
     "DataTraduzione": "",
     "Categoria": "Gameplay",
     "MODIT": "<b>OBBLIGATORIE:</b> XML Injector di Scumbumbo/Triplis/LittleMsSam",
-    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base",
     "DescrizioneIT": "Romantica: A Lover’s Type Mod” di ellesimsworld espande il tratto “Romantico” rendendolo più definito. Permette ai Sims dai giovani adulti agli anziani di scegliere fra sei tipi di amante (Passionale, Gentile, Piccante, Possessivo, Viziato, Noncurante), ognuno con interazioni sociali uniche, buff personalizzati e notifiche. Include anche un addon opzionale “Lovey Dovey.",
     "NoteIT": null
   },
@@ -875,7 +875,7 @@
     "DataTraduzione": "08/03/2026",
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco base RACCOMANDATI: In affitto - Al lavoro - Usciamo insieme - Cresciamo Insieme - Vita da liceali - Vita sull'isola - Vita e morte - Oasi innevata - Hobby e attività - Avventura nella giungla - Il mio matrimonio",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base RACCOMANDATI: In affitto - Al lavoro - Usciamo insieme - Cresciamo Insieme - Vita da liceali - Vita sull'isola - Vita e morte - Oasi innevata - Hobby e attività - Avventura nella giungla - Il mio matrimonio",
     "DescrizioneIT": "Introduce la difficoltà linguistica nel gioco, simulando le barriere linguistiche tra Sim di diverse nazionalità o culture. I Sim che non parlano la stessa lingua avranno difficoltà a comunicare, aggiungendo un livello di realismo e sfida nelle interazioni sociali.",
     "NoteIT": null
   },
@@ -891,7 +891,7 @@
     "DataTraduzione": null,
     "Categoria": "Utilità",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base",
     "DescrizioneIT": "Serve per il funzionamento di altre mod.",
     "NoteIT": null
   },
@@ -907,7 +907,7 @@
     "DataTraduzione": null,
     "Categoria": "Gameplay",
     "MODIT": "Nessuna",
-    "DLCIT": "OBBLIGATORI: Gioco base",
+    "DLCIT": "<b>OBBLIGATORI:</b> Gioco base",
     "DescrizioneIT": "Sblocca una serie di azioni speciali per il Mietitore e altri personaggi nel gioco, permettendo nuove interazioni e comportamenti che normalmente non sono disponibili, arricchendo l’esperienza di gioco.",
     "NoteIT": null
   },
